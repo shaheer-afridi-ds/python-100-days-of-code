@@ -34,9 +34,7 @@ for **Data Science and AI/ML**.
 ## 📅 Progress
 
 | Day | Project | Concepts | Code |
-| 001 | |
-| 002 | | | |
-| 003 | | | |
+
 
 
 ---
