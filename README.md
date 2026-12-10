@@ -1,10 +1,10 @@
-<div align="center">
+ <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0B3B60,100:00AEEF&height=180&section=header&text=100%20Days%20of%20Python&fontSize=44&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=One%20project.%20Every%20day.%20No%20skipping.&descSize=17&descAlignY=56"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B2F0B,100:FFD43B&height=180&section=header&text=100%20Days%20of%20Python&fontSize=44&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=One%20project.%20Every%20day.%20No%20skipping.&descSize=17&descAlignY=56"/>
 
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Progress](https://img.shields.io/badge/Progress-1%2F100-00AEEF?style=for-the-badge&labelColor=0D1117)
-![Status](https://img.shields.io/badge/Status-In_Progress-38BDF8?style=for-the-badge&labelColor=0D1117)
+![Progress](https://img.shields.io/badge/Progress-1%2F100-FFD43B?style=for-the-badge&labelColor=0D1117)
+![Status](https://img.shields.io/badge/Status-In_Progress-F59E0B?style=for-the-badge&labelColor=0D1117)
 
 </div>
 
@@ -12,30 +12,30 @@
 
 ## 📖 About
 
-My public log of the **100 Days of Code: Python Pro Bootcamp** (Dr. Angela Yu).
-Every day I build something, push it here, and write down what I learned.
+My public log of the **100 Days of Code: Python Pro Bootcamp** by Dr. Angela Yu.
 
-The goal is not to finish a course. It is to build a solid Python foundation
-for **Data Science and AI/ML**.
+Every day, I build something, push it here, and document what I learn.
 
-> The course gives the projects. My notes and my modifications are my own.
+The goal is to build a strong Python foundation for **Data Science and AI/ML**.
+
+> The course provides the projects. My notes and modifications are my own.
 
 ---
 
-## 🧭 Rules I follow
+## 🧭 Rules I Follow
 
-- One folder per day, pushed the same day
-- I type the code myself instead of copy-pasting
-- Every day's README has *what I learned* and *what confused me*
-- Where possible, I extend each project with something of my own
+- One folder per day.
+- Write and understand the code myself.
+- Every day's README documents what I learned.
+- Extend projects with my own ideas where possible.
 
 ---
 
 ## 📅 Progress
 
 | Day | Project | Concepts | Code |
-
-
+|:---:|---|---|---|
+| 01 | Band Name Generator | Printing, Variables, Strings, Input | [View Code](Day-01/main.py) · [Notes](Day-01/README.md) |
 
 ---
 
@@ -43,6 +43,6 @@ for **Data Science and AI/ML**.
 
 ### `Learn → Build → Improve`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00AEEF,50:0B3B60,100:0D1117&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD43B,50:3B2F0B,100:0D1117&height=100&section=footer"/>
 
 </div>
