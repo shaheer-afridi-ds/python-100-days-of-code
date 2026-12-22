@@ -32,6 +32,12 @@ A pizza ordering program that calculates the total cost based on pizza size and 
 
 An interactive text-based adventure game where users make decisions and navigate different paths to find the hidden treasure.
 
+## 🎮 Additional Practice
+
+### 4. Haunted Mansion
+
+A text-based adventure game where players explore a haunted mansion, make decisions, encounter different scenarios, and try to escape alive.
+
 ## 🧠 Key Learning
 
 Learned how to control program flow using conditional statements, combine conditions with logical operators, and create interactive programs that respond to different user decisions.
