@@ -1,9 +1,9 @@
-<div align="center">
+ <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B2F0B,100:FFD43B&height=180&section=header&text=100%20Days%20of%20Python&fontSize=44&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=One%20project.%20Every%20day.%20No%20skipping.&descSize=17&descAlignY=56"/>
 
 ![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Progress](https://img.shields.io/badge/Progress-2%2F100-FFD43B?style=for-the-badge&labelColor=0D1117)
+![Progress](https://img.shields.io/badge/Progress-3%2F100-FFD43B?style=for-the-badge&labelColor=0D1117)
 ![Status](https://img.shields.io/badge/Status-In_Progress-F59E0B?style=for-the-badge&labelColor=0D1117)
 
 </div>
@@ -37,6 +37,7 @@ The goal is to build a strong Python foundation for **Data Science and AI/ML**.
 |:---:|---|---|---|
 | 01 | Band Name Generator | Printing, Variables, Strings, Input | [View Code](Day-01/main.py) · [Notes](Day-01/README.md) |
 | 02 | BMI Calculator · Tip Calculator | Data Types, Type Conversion, Operators, PEMDAS, F-Strings | [Practice](Day-02/main.py) · [BMI](Day-02/bmi_calculator.py) · [Tip](Day-02/tip_calculator.py) · [Notes](Day-02/README.md) |
+| 03 | Roller Coaster · Python Pizza · Treasure Island · Haunted Mansion | Conditionals, Nested If Statements, Multiple Ifs, Logical Operators | [Practice](Day-03/conditionals_practice.py) · [Roller Coaster](Day-03/roller_coaster.py) · [Pizza](Day-03/python_pizza.py) · [Treasure Island](Day-03/treasure_island.py) · [Haunted Mansion](Day-03/haunted_mansion.py) · [Notes](Day-03/README.md) |
 
 ---
 
