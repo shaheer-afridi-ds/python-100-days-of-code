@@ -1,4 +1,5 @@
- <div align="center">
+
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B2F0B,100:FFD43B&height=160&section=header&text=Day%2004%20-%20Randomization%20%26%20Lists&fontSize=32&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Working%20with%20Random%20Values%20and%20Python%20Lists&descSize=15&descAlignY=60"/>
 
@@ -28,7 +29,7 @@
 
 ### 1. Heads or Tails
 
-A simple coin toss simulator that uses randomization to generate either Heads or Tails.
+A coin toss simulator that uses randomization to generate either Heads or Tails.
 
 ### 2. Random Friend Selector
 
@@ -47,7 +48,7 @@ A command-line game where the player competes against the computer.
 
 ## 🧠 Key Learning
 
-Learned how to generate random values, create and manipulate Python lists, access elements through indexing, handle invalid indexes, and combine randomization with conditional logic to build interactive programs.
+Learned how to generate random values, create and manipulate Python lists, access elements through indexing, understand invalid indexes, and combine randomization with conditional logic to build interactive programs.
 
 ---
 
