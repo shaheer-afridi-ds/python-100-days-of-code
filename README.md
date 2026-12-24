@@ -1,10 +1,11 @@
-  <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B2F0B,100:FFD43B&height=180&section=header&text=100%20Days%20of%20Python&fontSize=44&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=One%20project.%20Every%20day.%20No%20skipping.&descSize=17&descAlignY=56"/>
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B)
-![Progress](https://img.shields.io/badge/Progress-3%2F100-FFD43B?style=for-the-badge&labelColor=0D1117)
-![Status](https://img.shields.io/badge/Status-In_Progress-F59E0B?style=for-the-badge&labelColor=0D1117)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:3B2F0B,100:FFD43B&amp;height=180&amp;section=header&amp;text=100%20Days%20of%20Python&amp;fontSize=44&amp;fontColor=FFFFFF&amp;fontAlignY=35&amp;animation=fadeIn&amp;desc=One%20project.%20Every%20day.%20No%20skipping.&amp;descSize=17&amp;descAlignY=56"/>
+
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B)
+![Progress](https://img.shields.io/badge/Progress-4%2F100-FFD43B?style=for-the-badge&amp;labelColor=0D1117)
+![Status](https://img.shields.io/badge/Status-In_Progress-F59E0B?style=for-the-badge&amp;labelColor=0D1117)
 
 </div>
 
@@ -24,10 +25,10 @@ The course provides the projects. My notes and modifications are my own.
 
 ## 🧭 Rules I Follow
 
-One folder per day.
-Write and understand the code myself.
-Every day's README documents what I learned.
-Extend projects with my own ideas where possible.
+- One folder per day.
+- Write and understand the code myself.
+- Every day's README documents what I learned.
+- Extend projects with my own ideas where possible.
 
 ---
 
@@ -38,13 +39,14 @@ Extend projects with my own ideas where possible.
 | 01 | Band Name Generator | Printing, Variables, Strings, Input | [View Code](Day-01/main.py) · [Notes](Day-01/README.md) |
 | 02 | BMI Calculator · Tip Calculator | Data Types, Type Conversion, Operators, PEMDAS, F-Strings | [Practice](Day-02/main.py) · [BMI](Day-02/bmi_calculator.py) · [Tip](Day-02/tip_calculator.py) · [Notes](Day-02/README.md) |
 | 03 | Roller Coaster · Python Pizza · Treasure Island · Haunted Mansion | Conditionals, Nested If Statements, Multiple Ifs, Logical Operators | [Practice](Day-03/conditionals_practice.py) · [Roller Coaster](Day-03/roller_coaster.py) · [Pizza](Day-03/python_pizza.py) · [Treasure Island](Day-03/treasure_island.py) · [Haunted Mansion](Day-03/haunted_mansion.py) · [Notes](Day-03/README.md) |
+| 04 | Heads or Tails · Rock, Paper, Scissors | Randomization, Lists, Indexing, Negative Indexing, List Modification, append(), len(), IndexError, Nested Lists | [Coin Toss](Day-04/coin_toss.py) · [Rock, Paper, Scissors](Day-04/rock_paper_scissors.py) · [Concepts](Day-04/concepts.md) · [Notes](Day-04/README.md) |
 
 ---
 
 <div align="center">
 
-### Learn → Build → Improve
+### `Learn → Build → Improve`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD43B,50:3B2F0B,100:0D1117&height=100&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FFD43B,50:3B2F0B,100:0D1117&amp;height=100&amp;section=footer"/>
 
 </div>
