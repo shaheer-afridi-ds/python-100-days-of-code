@@ -1,12 +1,13 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0D1117,3B2F0B,FFD43B&height=160&section=header&text=Day%2004%20-%20Randomization%20%26%20Lists&fontSize=34&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=Working%20with%20Random%20Values%20and%20Python%20Lists&descSize=15&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:3B2F0B,100:FFD43B&amp;height=160&amp;section=header&amp;text=Day%2004%20-%20Randomization%20and%20Lists&amp;fontSize=34&amp;fontColor=FFFFFF&amp;fontAlignY=38&amp;animation=fadeIn&amp;desc=Working%20with%20Random%20Values%20and%20Python%20Lists&amp;descSize=15&amp;descAlignY=60" />
 
 <br/>
 
-<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=FFD43B" alt="Python" />
-<img src="https://img.shields.io/badge/Day-04%2F100-FFD43B?style=for-the-badge&labelColor=0D1117" alt="Day 04/100" />
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&amp;logo=python&amp;logoColor=FFD43B" alt="Python" />
+
+<img src="https://img.shields.io/badge/Day-04%2F100-FFD43B?style=for-the-badge&amp;labelColor=0D1117" alt="Day 04/100" />
 
 </div>
 
@@ -31,7 +32,7 @@
 
 ### 1. Heads or Tails
 
-A coin toss simulator using Python's random module to generate either Heads or Tails.
+A coin toss simulator that uses Python's random module to generate either Heads or Tails.
 
 ### 2. Random Friend Selector
 
@@ -58,6 +59,6 @@ Learned how to generate random values, create and manipulate Python lists, acces
 
 ### `Learn → Build → Improve`
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=FFD43B,3B2F0B,0D1117&height=100&section=footer" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:FFD43B,50:3B2F0B,100:0D1117&amp;height=100&amp;section=footer" />
 
 </div>
