@@ -1,4 +1,4 @@
- <div align="center">
+<div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B2F0B,100:FFD43B&height=160&section=header&text=Day%2005%20-%20Python%20Loops&fontSize=36&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=For%20Loops%2C%20Iteration%20and%20Password%20Generation&descSize=14&descAlignY=60" />
 
@@ -30,25 +30,19 @@
 
 ## 💻 Projects & Practice
 
-### 1. Student Score Analyzer
+### 1. For Loops and List Iteration
 
-A program that iterates through a list of student scores to identify the highest score using a `for` loop and conditional statements.
+Practiced iterating through Python lists and executing repeated instructions using `for` loops.
 
-**Features:**
-- Iterating through student scores.
-- Comparing values using conditional logic.
-- Tracking and updating the highest score.
+### 2. Student Score Analyzer
 
-### 2. Gauss Challenge
+A program that identifies the highest score from a list using iteration and conditional logic.
 
-A program that calculates the sum of numbers from 1 to 100 using a `for` loop and an accumulator variable.
+### 3. Range and Gauss Challenge
 
-**Features:**
-- Generating number sequences with `range()`.
-- Accumulating values using `+=`.
-- Calculating a running total through iteration.
+Practiced generating number sequences using `range()` and calculating the sum of numbers from 1 to 100 using an accumulator.
 
-### 3. PyPassword Generator
+### 4. PyPassword Generator
 
 A password generator that creates random passwords based on the number of letters, symbols, and numbers selected by the user.
 
